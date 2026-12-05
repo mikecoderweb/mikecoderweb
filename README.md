@@ -1,20 +1,43 @@
-# Salom, men Muydinkhon 👋
+# Hi, I'm Muydinkhon
 
-Dasturlaş öqituvçisi va fullstack dasturçiman. Veb ilovalar quraman va ularning xavfsizligini örganaman.
+**Mentor** at CoddyCamp IT Academy · Tashkent, Uzbekistan
 
-- 👨‍🏫 CoddyCamp IT Academy'da Mentor
-- 🎓 Cambridge International University (Millat Umidi, Toşkent) talabasi
-- 🔐 Pentesting amaliyoti: TryHackMe, Hack The Box, picoCTF, OverTheWire Bandit
-- 🌐 Özbek (ona tili), ingliz (advanced), rus (pre-intermediate)
+I build web applications from the database and API to the interface, and I study how to secure them. 3+ years of programming experience, with a focus on cybersecurity (pentest and SOC) and full-stack development.
 
-## Texnologiyalar
-**Frontend:** JavaScript, React, Redux, Tailwind CSS, Sass  
-**Backend:** Node.js, Express, MongoDB  
-**Xavfsizlik:** Kali Linux, Burp Suite, Nmap, Wireshark, Metasploit
+## What I've built
 
-## Loyihalar
-- [Teacher Maruf](https://teacher-maruf.vercel.app): mijoz uçun köp tilli kurs sayti
-- [Içki kompas](https://github.com/mikecoderweb/ichki-kompas): qiziqiş va şaxsiyat testlari, sayt va Telegram bot (işlanmoqda)
-- [Auth Token](https://github.com/mikecoderweb/Auth-Token): access va refresh token bilan autentifikatsiya
+- **[CyberTerminal](https://cyberterminal.onrender.com)**: game-style platform for learning Linux, macOS, Windows and PowerShell commands, with missions and live competitions
+- **[Içki Kompas](https://ichki-kompas.vercel.app)**: interest and personality tests, available as a website and a Telegram bot (in progress)
+- **[Teacher Maruf](https://teachermaruf.uz)**: multilingual website for an English speaking and IELTS course, built for a client
 
-📫 [Portfolio](https://portfolio0-ebon.vercel.app) · muydinkhon.abduvaliev04@gmail.com
+## Tech
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+
+Security practice: TryHackMe, Hack The Box, picoCTF, OverTheWire Bandit. Also Nmap and Metasploit.
+
+## Selected repositories
+
+| Project | What it is |
+|---|---|
+| [cyberterminal](https://github.com/mikecoderweb/cyberterminal) | Terminal learning platform |
+| [ichki-kompas](https://github.com/mikecoderweb/ichki-kompas) | Tests website and Telegram bot |
+| [portfolio0](https://github.com/mikecoderweb/portfolio0) | My portfolio site |
+| [Auth-Token](https://github.com/mikecoderweb/Auth-Token) | Access and refresh token authentication |
+| [RBAC-CRUD](https://github.com/mikecoderweb/RBAC-CRUD) | Role-based access control API |
+
+## Contact
+
+I'm open to collaboration and new projects: write to me.
+
+[Portfolio](https://portfolio0-ebon.vercel.app) · [Telegram](https://t.me/Muyd1nkhon) · [Instagram](https://www.instagram.com/muydinkhon1/) · [Email](mailto:muydinkhon.abduvaliev04@gmail.com)
