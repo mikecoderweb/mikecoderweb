@@ -8,8 +8,8 @@ Dasturlash o'qituvchisi va fullstack dasturchiman. Veb ilovalar quraman va ularn
 - 🌐 O'zbek (ona tili), ingliz (advanced), rus (pre-intermediate)
 
 ## Texnologiyalar
-**Frontend:** JavaScript, React, Redux, Tailwind CSS, Sass
-**Backend:** Node.js, Express, MongoDB
+**Frontend:** JavaScript, React, Redux, Tailwind CSS, Sass  
+**Backend:** Node.js, Express, MongoDB  
 **Xavfsizlik:** Kali Linux, Burp Suite, Nmap, Wireshark, Metasploit
 
 ## Loyihalar
