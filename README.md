@@ -2,7 +2,7 @@
 
 Dasturlash o'qituvchisi va fullstack dasturchiman. Veb ilovalar quraman va ularning xavfsizligini o'rganaman.
 
-- 👨‍🏫 CoddyCamp IT Academy'da Main Teacher
+- 👨‍🏫 CoddyCamp IT Academy'da Mentor
 - 🎓 Cambridge International University (Millat Umidi, Toshkent) talabasi
 - 🔐 Pentesting amaliyoti: TryHackMe, Hack The Box, picoCTF, OverTheWire Bandit
 - 🌐 O'zbek (ona tili), ingliz (advanced), rus (pre-intermediate)
