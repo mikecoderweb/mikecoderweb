@@ -40,4 +40,4 @@ Security practice: TryHackMe, Hack The Box, picoCTF, OverTheWire Bandit. Also Nm
 
 I'm open to collaboration and new projects: write to me.
 
-[Portfolio](https://portfolio0-ebon.vercel.app) · [Telegram](https://t.me/Muyd1nkhon) · [Instagram](https://www.instagram.com/muydinkhon1/) · [Email](mailto:muydinkhon.abduvaliev04@gmail.com)
+[Portfolio](https://portfolio0-ebon.vercel.app) · [LinkedIn](https://www.linkedin.com/in/muydinkhon-abduvaliev-335ab943a/) · [Telegram](https://t.me/Muyd1nkhon) · [Instagram](https://www.instagram.com/muydinkhon1/) · [Email](mailto:muydinkhon.abduvaliev04@gmail.com)
