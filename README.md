@@ -6,6 +6,7 @@ I build web applications from the database and API to the interface, and I study
 
 ## What I've built
 
+- **[KitobShop](https://kitobshop-tau.vercel.app)**: online book store and rental platform with e-books, audiobooks, an in-browser reader, an admin panel, and layered security hardening (React, NestJS, PostgreSQL, Docker)
 - **[CyberTerminal](https://cyberterminal.onrender.com)**: game-style platform for learning Linux, macOS, Windows and PowerShell commands, with missions and live competitions
 - **[Içki Kompas](https://ichki-kompas.vercel.app)**: interest and personality tests, available as a website and a Telegram bot (in progress)
 - **[Teacher Maruf](https://teachermaruf.uz)**: multilingual website for an English speaking and IELTS course, built for a client
@@ -17,6 +18,9 @@ I build web applications from the database and API to the interface, and I study
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
