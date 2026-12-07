@@ -34,6 +34,7 @@ Security practice: TryHackMe, Hack The Box, picoCTF, OverTheWire Bandit. Also Nm
 
 | Project | What it is |
 |---|---|
+| [kitobshop](https://github.com/mikecoderweb/kitobshop) | Book store and rental platform (React, NestJS, PostgreSQL) |
 | [cyberterminal](https://github.com/mikecoderweb/cyberterminal) | Terminal learning platform |
 | [ichki-kompas](https://github.com/mikecoderweb/ichki-kompas) | Tests website and Telegram bot |
 | [portfolio0](https://github.com/mikecoderweb/portfolio0) | My portfolio site |
