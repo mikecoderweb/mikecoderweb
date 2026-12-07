@@ -7,7 +7,7 @@ I build web applications from the database and API to the interface, and I study
 ## What I've built
 
 - **[KitobShop](https://kitobshop-tau.vercel.app)**: online book store and rental platform with e-books, audiobooks, an in-browser reader, an admin panel, and layered security hardening (React, NestJS, PostgreSQL, Docker)
-- **[CyberTerminal](https://cyberterminal.onrender.com)**: game-style platform for learning Linux, macOS, Windows and PowerShell commands, with missions and live competitions
+- **[CyberTerminal](https://cyberterminal.onrender.com)**: hands-on cybersecurity learning platform with 20 tracks (Linux, PowerShell, SOC, web security, cryptography, forensics, cloud, Python and more), a browser terminal simulator, certificates, quizzes, live cyber news and personal notes
 - **[Içki Kompas](https://ichki-kompas.vercel.app)**: interest and personality tests, available as a website and a Telegram bot (in progress)
 - **[Teacher Maruf](https://teachermaruf.uz)**: multilingual website for an English speaking and IELTS course, built for a client
 
