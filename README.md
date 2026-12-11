@@ -9,6 +9,7 @@ I build web applications from the database and API to the interface, and I study
 - **[KitobShop](https://kitobshop-tau.vercel.app)**: online book store and rental platform with e-books, audiobooks, an in-browser reader, an admin panel, and layered security hardening (React, NestJS, PostgreSQL, Docker)
 - **[CyberTerminal](https://cyberterminal.onrender.com)**: hands-on cybersecurity learning platform with 20 tracks (Linux, PowerShell, SOC, web security, cryptography, forensics, cloud, Python and more), a browser terminal simulator, certificates, quizzes, live cyber news and personal notes
 - **[Içki Kompas](https://ichki-kompas.vercel.app)**: interest and personality tests, available as a website and a Telegram bot (in progress)
+- **[Video Yuklovchi Bot](https://t.me/yuklovchi1bot)**: Telegram bot that downloads video and MP3 from YouTube, Instagram, TikTok and other sites and recognizes songs (Python, aiogram, PostgreSQL, Docker)
 - **[Teacher Maruf](https://teachermaruf.uz)**: multilingual website for an English speaking and IELTS course, built for a client
 
 ## Tech
@@ -37,6 +38,7 @@ Security practice: TryHackMe, Hack The Box, picoCTF, OverTheWire Bandit. Also Nm
 | [kitobshop](https://github.com/mikecoderweb/kitobshop) | Book store and rental platform (React, NestJS, PostgreSQL) |
 | [cyberterminal](https://github.com/mikecoderweb/cyberterminal) | Terminal learning platform |
 | [ichki-kompas](https://github.com/mikecoderweb/ichki-kompas) | Tests website and Telegram bot |
+| [video-yuklovchi-bot](https://github.com/mikecoderweb/video-yuklovchi-bot) | Telegram video downloader bot (Python, aiogram) |
 | [portfolio0](https://github.com/mikecoderweb/portfolio0) | My portfolio site |
 | [Auth-Token](https://github.com/mikecoderweb/Auth-Token) | Access and refresh token authentication |
 | [RBAC-CRUD](https://github.com/mikecoderweb/RBAC-CRUD) | Role-based access control API |
